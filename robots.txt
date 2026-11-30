@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leak-detection-in-naples.vercel.app/sitemap.xml
