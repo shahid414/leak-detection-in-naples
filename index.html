@@ -123,10 +123,52 @@
             <!-- Desktop Nav Links -->
             <nav class="hidden md:flex items-center gap-6 font-medium text-slate-700 text-sm">
                 <a href="#home" class="hover:text-brand-600 transition">Home</a>
-                <a href="#services" class="hover:text-brand-600 transition">Services (18)</a>
+                <div class="relative group">
+                    <button class="flex items-center gap-1 hover:text-brand-600 transition" aria-haspopup="true" aria-expanded="false">
+                        Services
+                        <svg class="w-4 h-4 transition-transform duration-200 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                        <div class="bg-white border border-slate-200 rounded-xl shadow-xl p-3 grid grid-cols-2 gap-1 w-[560px] max-w-[90vw]">
+                        <a href="#water-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Water Leak Detection</a>
+                        <a href="#slab-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Slab Leak Detection</a>
+                        <a href="#underground-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Underground Leak Detection</a>
+                        <a href="#thermal-imaging-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Thermal Imaging Detection</a>
+                        <a href="#gas-line-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Gas Line Leak Detection</a>
+                        <a href="#irrigation-sprinkler-leaks" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Irrigation & Sprinkler Leaks</a>
+                        <a href="#pipe-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Pipe Leak Detection</a>
+                        <a href="#foundation-basement-leaks" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Foundation & Basement Leaks</a>
+                        <a href="#hidden-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Hidden Leak Detection</a>
+                        <a href="#acoustic-ultrasonic-location" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Acoustic & Ultrasonic Location</a>
+                        <a href="#ceiling-wall-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Ceiling & Wall Leak Detection</a>
+                        <a href="#sewer-line-camera-leak-inspection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Sewer Line Camera Leak Inspection</a>
+                        <a href="#pool-spa-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Pool & Spa Leak Detection</a>
+                        <a href="#commercial-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Commercial Leak Detection</a>
+                        <a href="#emergency-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Emergency Leak Detection</a>
+                        <a href="#plumbing-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Plumbing Leak Detection</a>
+                        <a href="#sewer-line-leak-detection" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Sewer Line Leak Detection</a>
+                        <a href="#leak-inspection-diagnosis" class="svc-link block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Leak Inspection & Diagnosis</a>
+                        </div>
+                    </div>
+                </div>
                 <a href="#symptoms" class="hover:text-brand-600 transition">Warning Signs</a>
                 <a href="#why-us" class="hover:text-brand-600 transition">Why Us</a>
-                <a href="#service-area" class="hover:text-brand-600 transition">Service Areas</a>
+                <div class="relative group">
+                    <button class="flex items-center gap-1 hover:text-brand-600 transition" aria-haspopup="true" aria-expanded="false">
+                        Service Areas
+                        <svg class="w-4 h-4 transition-transform duration-200 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                        <div class="bg-white border border-slate-200 rounded-xl shadow-xl p-3 w-[240px]">
+                        <a href="#service-area" onclick="selectArea('Newark')" class="block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Newark (Primary)</a>
+                        <a href="#service-area" onclick="selectArea('Brookside')" class="block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Brookside</a>
+                        <a href="#service-area" onclick="selectArea('Pike Creek')" class="block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Pike Creek</a>
+                        <a href="#service-area" onclick="selectArea('Bear')" class="block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Bear</a>
+                        <a href="#service-area" onclick="selectArea('Hockessin')" class="block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Hockessin</a>
+                        <a href="#service-area" onclick="selectArea('Glasgow')" class="block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-600 text-slate-700 text-sm whitespace-nowrap">Glasgow</a>
+                        </div>
+                    </div>
+                </div>
                 <a href="#faqs" class="hover:text-brand-600 transition">FAQs</a>
             </nav>
 
@@ -147,10 +189,44 @@
         <!-- Mobile Drawer -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3">
             <a href="#home" class="mobile-link block py-2 font-medium text-slate-700 hover:text-brand-600">Home</a>
-            <a href="#services" class="mobile-link block py-2 font-medium text-slate-700 hover:text-brand-600">Services (18 High-Demand)</a>
+            <button id="mobile-services-btn" class="flex w-full items-center justify-between py-2 font-medium text-slate-700 hover:text-brand-600">
+                Services (18)
+                <svg id="mobile-services-chevron" class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="mobile-services-list" class="hidden space-y-1 pb-2">
+                <a href="#water-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Water Leak Detection</a>
+                <a href="#slab-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Slab Leak Detection</a>
+                <a href="#underground-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Underground Leak Detection</a>
+                <a href="#thermal-imaging-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Thermal Imaging Detection</a>
+                <a href="#gas-line-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Gas Line Leak Detection</a>
+                <a href="#irrigation-sprinkler-leaks" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Irrigation & Sprinkler Leaks</a>
+                <a href="#pipe-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Pipe Leak Detection</a>
+                <a href="#foundation-basement-leaks" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Foundation & Basement Leaks</a>
+                <a href="#hidden-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Hidden Leak Detection</a>
+                <a href="#acoustic-ultrasonic-location" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Acoustic & Ultrasonic Location</a>
+                <a href="#ceiling-wall-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Ceiling & Wall Leak Detection</a>
+                <a href="#sewer-line-camera-leak-inspection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Sewer Line Camera Leak Inspection</a>
+                <a href="#pool-spa-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Pool & Spa Leak Detection</a>
+                <a href="#commercial-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Commercial Leak Detection</a>
+                <a href="#emergency-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Emergency Leak Detection</a>
+                <a href="#plumbing-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Plumbing Leak Detection</a>
+                <a href="#sewer-line-leak-detection" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Sewer Line Leak Detection</a>
+                <a href="#leak-inspection-diagnosis" class="mobile-link svc-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Leak Inspection & Diagnosis</a>
+            </div>
             <a href="#symptoms" class="mobile-link block py-2 font-medium text-slate-700 hover:text-brand-600">Warning Signs</a>
             <a href="#why-us" class="mobile-link block py-2 font-medium text-slate-700 hover:text-brand-600">Why Us</a>
-            <a href="#service-area" class="mobile-link block py-2 font-medium text-slate-700 hover:text-brand-600">Service Area</a>
+            <button id="mobile-areas-btn" class="flex w-full items-center justify-between py-2 font-medium text-slate-700 hover:text-brand-600">
+                Service Areas
+                <svg id="mobile-areas-chevron" class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="mobile-areas-list" class="hidden space-y-1 pb-2">
+                <a href="#service-area" onclick="selectArea('Newark')" class="mobile-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Newark (Primary)</a>
+                <a href="#service-area" onclick="selectArea('Brookside')" class="mobile-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Brookside</a>
+                <a href="#service-area" onclick="selectArea('Pike Creek')" class="mobile-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Pike Creek</a>
+                <a href="#service-area" onclick="selectArea('Bear')" class="mobile-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Bear</a>
+                <a href="#service-area" onclick="selectArea('Hockessin')" class="mobile-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Hockessin</a>
+                <a href="#service-area" onclick="selectArea('Glasgow')" class="mobile-link block py-1.5 pl-4 text-sm text-slate-600 hover:text-brand-600">Glasgow</a>
+            </div>
             <a href="#faqs" class="mobile-link block py-2 font-medium text-slate-700 hover:text-brand-600">FAQs</a>
             <a href="#contact" class="mobile-link block w-full text-center bg-accent-500 text-white py-3 rounded-lg font-bold shadow-md mt-4">Request Leak Inspection</a>
         </div>
@@ -283,7 +359,7 @@
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="services-grid">
 
                 <!-- 1. Water Leak Detection -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
+                <div id="water-leak-detection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
@@ -299,7 +375,7 @@
                 </div>
 
                 <!-- 2. Slab Leak Detection -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="high-call">
+                <div id="slab-leak-detection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="high-call">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
@@ -315,7 +391,7 @@
                 </div>
 
                 <!-- 3. Underground Leak Detection -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="outdoor">
+                <div id="underground-leak-detection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="outdoor">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2v1a2 2 0 002 2h2.108m-2.108-2.5a2.5 2.5 0 002.5-2.5V4.058M12 2a10 10 0 100 20 10 10 0 000-20z"/></svg>
@@ -331,7 +407,7 @@
                 </div>
 
                 <!-- 4. Thermal Imaging Leak Detection (NEW - High Search Demand) -->
-                <div class="service-card bg-white p-6 rounded-xl border-2 border-brand-500/40 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
+                <div id="thermal-imaging-detection" class="service-card bg-white p-6 rounded-xl border-2 border-brand-500/40 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
                     <div>
                         <div class="flex items-center justify-between mb-4">
                             <div class="w-12 h-12 bg-amber-50 text-amber-600 rounded-lg flex items-center justify-center">
@@ -350,7 +426,7 @@
                 </div>
 
                 <!-- 5. Gas Line & Natural Gas Leak Detection (NEW - High Urgency) -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="high-call">
+                <div id="gas-line-leak-detection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="high-call">
                     <div>
                         <div class="flex items-center justify-between mb-4">
                             <div class="w-12 h-12 bg-red-50 text-red-600 rounded-lg flex items-center justify-center">
@@ -369,7 +445,7 @@
                 </div>
 
                 <!-- 6. Irrigation & Sprinkler Leak Detection (NEW - Outdoor) -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="outdoor">
+                <div id="irrigation-sprinkler-leaks" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="outdoor">
                     <div>
                         <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
@@ -385,7 +461,7 @@
                 </div>
 
                 <!-- 7. Pipe Leak Detection -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
+                <div id="pipe-leak-detection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/></svg>
@@ -401,7 +477,7 @@
                 </div>
 
                 <!-- 8. Foundation & Basement Leak Detection (NEW) -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
+                <div id="foundation-basement-leaks" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
@@ -417,7 +493,7 @@
                 </div>
 
                 <!-- 9. Hidden Leak Detection -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
+                <div id="hidden-leak-detection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
@@ -433,7 +509,7 @@
                 </div>
 
                 <!-- 10. Acoustic & Ultrasonic Leak Location (NEW) -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
+                <div id="acoustic-ultrasonic-location" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
@@ -449,7 +525,7 @@
                 </div>
 
                 <!-- 11. Ceiling & Wall Leak Detection -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
+                <div id="ceiling-wall-leak-detection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6z"/></svg>
@@ -465,7 +541,7 @@
                 </div>
 
                 <!-- 12. Sewer & Main Drain Inspection (NEW) -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="high-call">
+                <div id="sewer-line-camera-leak-inspection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="high-call">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
@@ -481,7 +557,7 @@
                 </div>
 
                 <!-- 13. Pool & Spa Leak Detection -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="outdoor">
+                <div id="pool-spa-leak-detection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="outdoor">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2 1m0 0l-2-1m2 1v2.5M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5"/></svg>
@@ -497,7 +573,7 @@
                 </div>
 
                 <!-- 14. Commercial Leak Detection -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="high-call">
+                <div id="commercial-leak-detection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="high-call">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1"/></svg>
@@ -513,7 +589,7 @@
                 </div>
 
                 <!-- 15. Emergency Leak Detection -->
-                <div class="service-card bg-white p-6 rounded-xl border border-red-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="high-call">
+                <div id="emergency-leak-detection" class="service-card bg-white p-6 rounded-xl border border-red-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="high-call">
                     <div>
                         <div class="w-12 h-12 bg-red-50 text-red-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
@@ -529,7 +605,7 @@
                 </div>
 
                 <!-- 16. Plumbing Leak Detection -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
+                <div id="plumbing-leak-detection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a2 2 0 01-2 2 2 2 0 01-2-2V4zM4 8a2 2 0 012-2h12a2 2 0 012 2v10a2 2 0 01-2 2H6a2 2 0 01-2-2V8z"/></svg>
@@ -545,7 +621,7 @@
                 </div>
 
                 <!-- 17. Sewer Leak Detection -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="outdoor">
+                <div id="sewer-line-leak-detection" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="outdoor">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
@@ -561,7 +637,7 @@
                 </div>
 
                 <!-- 18. Comprehensive Inspection & Diagnosis -->
-                <div class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
+                <div id="leak-inspection-diagnosis" class="service-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between" data-category="residential">
                     <div>
                         <div class="w-12 h-12 bg-brand-50 text-brand-600 rounded-lg flex items-center justify-center mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
@@ -1141,6 +1217,23 @@
             document.getElementById('contact-form').classList.add('hidden');
             document.getElementById('form-success').classList.remove('hidden');
         }
+    </script>
+<script>
+        // Services dropdown: mobile expand/collapse + reset grid filter on service click
+        document.getElementById("mobile-areas-btn")?.addEventListener("click", function () {
+            document.getElementById("mobile-areas-list").classList.toggle("hidden");
+            document.getElementById("mobile-areas-chevron").classList.toggle("rotate-180");
+        });
+        document.getElementById("mobile-services-btn")?.addEventListener("click", function () {
+            document.getElementById("mobile-services-list").classList.toggle("hidden");
+            document.getElementById("mobile-services-chevron").classList.toggle("rotate-180");
+        });
+        document.querySelectorAll(".svc-link").forEach(function (link) {
+            link.addEventListener("click", function () {
+                var allBtn = document.querySelector('.filter-btn[data-filter="all"]');
+                if (allBtn) allBtn.click();
+            });
+        });
     </script>
 </body>
 </html>
